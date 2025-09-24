@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  text-align: center;
+  margin: 0;
+  padding: 2rem;
+}
+
+header h1 {
+  color: #6200ea;
+}
+
+.profile img {
+  border-radius: 50%;
+  margin: 1rem 0;
+}
+
+button {
+  background: #6200ea;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  margin: 0.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+button:hover {
+  background: #3700b3;
+  transform: scale(1.05);
+}
